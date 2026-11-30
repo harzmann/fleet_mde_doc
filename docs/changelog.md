@@ -1,10 +1,18 @@
 # Änderungen
 
-Build: 1.9.5b4 (21)<br>
-Commit: [9bce791b6a08a523815709d3d9110530d3ec11ba](https://github.com/harzmann/fleet_mde/commit/9bce791b6a08a523815709d3d9110530d3ec11ba)<br>
-Build-Zeitpunkt: 2026-11-02T10:04:05Z
+Build: 1.9.5b5 (22)<br>
+Commit: [13317ef4ec8c904fb3245dcd342e82fbc5e37b1d](https://github.com/harzmann/fleet_mde/commit/13317ef4ec8c904fb3245dcd342e82fbc5e37b1d)<br>
+Build-Zeitpunkt: 2026-11-30T19:19:56Z
 
 # ChangeLog
+
+## 2026-11-30 - 1.9.5b5
+
+- Werkstattauftragslisten und -details lesen SOAP-nil ohne NullPointerException. Leere Termine bleiben leer; alte Ersatzdaten werden nicht als echte Termine angezeigt.
+- Die Antwortfelder bleiben an ihren bisherigen Positionen; vorhandene Termine und AW-Bruchteile wie 0,01 werden beim Bearbeiten der Beschreibung weitergegeben.
+- Kompatibel mit den nullable Terminen und Double-AW-Werten des Webservices 1.3.12.0. Nach einem Serverupdate die Auftragsliste neu laden.
+- Regressionstests verwenden die echte ksoap2-3.6.4-Bibliothek und vom Webservicevertrag serialisierte Beispielantworten.
+
 
 ## 2026-11-02 - 1.9.5b4
 

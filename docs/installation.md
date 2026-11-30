@@ -12,18 +12,18 @@ Diese Anleitung richtet sich an die Kunden-IT.
 
 ## Download
 
-1. APK herunterladen: [Fleet_MDE_1.9.5b4_9bce791b.apk](https://github.com/harzmann/fleet_mde_doc/releases/download/customer-test-latest/Fleet_MDE_1.9.5b4_9bce791b.apk)
-2. Optional Prüfsumme herunterladen: [Fleet_MDE_1.9.5b4_9bce791b.apk.sha256](https://github.com/harzmann/fleet_mde_doc/releases/download/customer-test-latest/Fleet_MDE_1.9.5b4_9bce791b.apk.sha256)
+1. APK herunterladen: [Fleet_MDE_1.9.5b5_13317ef4.apk](https://github.com/harzmann/fleet_mde_doc/releases/download/customer-test-latest/Fleet_MDE_1.9.5b5_13317ef4.apk)
+2. Optional Prüfsumme herunterladen: [Fleet_MDE_1.9.5b5_13317ef4.apk.sha256](https://github.com/harzmann/fleet_mde_doc/releases/download/customer-test-latest/Fleet_MDE_1.9.5b5_13317ef4.apk.sha256)
 3. SHA256 vergleichen:
 
 `powershell
-Get-FileHash -Algorithm SHA256 ".\Fleet_MDE_1.9.5b4_9bce791b.apk"
+Get-FileHash -Algorithm SHA256 ".\Fleet_MDE_1.9.5b5_13317ef4.apk"
 `
 
 Erwartete SHA256:
 
 `	ext
-1885bb76b87b22b97f0b039795c2fa625b1ceb4025719a5494ca233add5dbcaa
+2b109f3237656ad9331f8e653140f40958e994ff76aab06f9438414adb5e74bb
 `
 
 ## Manuelle Installation
@@ -40,7 +40,7 @@ Erwartete SHA256:
 
 `powershell
 adb devices
-adb install -r "Fleet_MDE_1.9.5b4_9bce791b.apk"
+adb install -r "Fleet_MDE_1.9.5b5_13317ef4.apk"
 `
 
 ## Funktionstest

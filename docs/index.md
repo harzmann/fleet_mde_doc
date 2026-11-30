@@ -9,16 +9,16 @@ Hier stellt EH Systemhaus die aktuelle FLEET MDE Testversion für Kunden bereit.
 
 | Feld | Wert |
 | --- | --- |
-| Version | 1.9.5b4 |
-| VersionCode | 21 |
-| Build-Zeitpunkt | 2026-11-02T10:04:05Z |
-| Commit | [9bce791b6a08a523815709d3d9110530d3ec11ba](https://github.com/harzmann/fleet_mde/commit/9bce791b6a08a523815709d3d9110530d3ec11ba) |
-| APK | [Fleet_MDE_1.9.5b4_9bce791b.apk](https://github.com/harzmann/fleet_mde_doc/releases/download/customer-test-latest/Fleet_MDE_1.9.5b4_9bce791b.apk) |
-| SHA256 | [Fleet_MDE_1.9.5b4_9bce791b.apk.sha256](https://github.com/harzmann/fleet_mde_doc/releases/download/customer-test-latest/Fleet_MDE_1.9.5b4_9bce791b.apk.sha256) |
+| Version | 1.9.5b5 |
+| VersionCode | 22 |
+| Build-Zeitpunkt | 2026-11-30T19:19:56Z |
+| Commit | [13317ef4ec8c904fb3245dcd342e82fbc5e37b1d](https://github.com/harzmann/fleet_mde/commit/13317ef4ec8c904fb3245dcd342e82fbc5e37b1d) |
+| APK | [Fleet_MDE_1.9.5b5_13317ef4.apk](https://github.com/harzmann/fleet_mde_doc/releases/download/customer-test-latest/Fleet_MDE_1.9.5b5_13317ef4.apk) |
+| SHA256 | [Fleet_MDE_1.9.5b5_13317ef4.apk.sha256](https://github.com/harzmann/fleet_mde_doc/releases/download/customer-test-latest/Fleet_MDE_1.9.5b5_13317ef4.apk.sha256) |
 
 ## Download
 
-[Aktuelle APK herunterladen](https://github.com/harzmann/fleet_mde_doc/releases/download/customer-test-latest/Fleet_MDE_1.9.5b4_9bce791b.apk)
+[Aktuelle APK herunterladen](https://github.com/harzmann/fleet_mde_doc/releases/download/customer-test-latest/Fleet_MDE_1.9.5b5_13317ef4.apk)
 
 Die Einrichtung erfolgt nach der Installation über die App-Einstellungen oder per QR-Code.
 
