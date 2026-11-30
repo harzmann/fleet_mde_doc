@@ -1,10 +1,17 @@
 # Änderungen
 
 Build: 1.9.5b5 (22)<br>
-Commit: [13317ef4ec8c904fb3245dcd342e82fbc5e37b1d](https://github.com/harzmann/fleet_mde/commit/13317ef4ec8c904fb3245dcd342e82fbc5e37b1d)<br>
-Build-Zeitpunkt: 2026-11-30T19:19:56Z
+Commit: [51eb646e6530b79d4d8bea0bcac17c9368ef6833](https://github.com/harzmann/fleet_mde/commit/51eb646e6530b79d4d8bea0bcac17c9368ef6833)<br>
+Build-Zeitpunkt: 2026-11-30T20:06:30Z
 
 # ChangeLog
+
+## Unveröffentlicht
+
+### Bereitstellung und Prüfung
+
+- Signierte Kunden-APK `1.9.5b5` (VersionCode 22) am 30.11.2026 veröffentlicht; Download, SHA256 und APK-Signatur erfolgreich geprüft.
+- Vollständiger Android-Build und SOAP-Regressionstests mit ksoap2 3.6.4 erfolgreich. Der zugehörige Webservice `1.3.12.0` ist produktiv verfügbar; nach Installation der APK die Auftragslisten neu laden.
 
 ## 2026-11-30 - 1.9.5b5
 
